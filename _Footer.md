@@ -1,0 +1,1 @@
+![FR-banner](http://wiki.thefuturerobots.com/lib/exe/fetch.php?cache=&media=fr-horizontal.png)
